@@ -1,0 +1,45 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+section {
+    padding: 35px;
+}
+
+h2 {
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.section1 {
+    background-color: #eeeeee;
+}
+
+.section2 {
+    background-color: #bbbbbb;
+}
+
+.section3 {
+    background-color: #eeeeee;
+}
+
+.section4 {
+    background-color: #bbbbbb;
+}
+
+.blok {
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.blok img {
+    width: 60%;
+}
+
+.blok p {
+    font-size: 16px;
+}
