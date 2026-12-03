@@ -1,0 +1,11 @@
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url("bg-image.jpeg");
+    background-position: center center;
+        background-size: cover;
+}
+
+.hero-card {
+    padding: 1em;
+}
