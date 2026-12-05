@@ -1,0 +1,97 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at center,
+        #103c78 0%,
+        #103c78 35%,
+        #0b2d60 35.5%,
+        #0b2d60 55%,
+        #071b40 55.5%,
+        #071b40 75%,
+        #080d30 75.5%);
+}
+
+.bubble-container {
+    position: relative;
+    min-height: 1200px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-top: 40px;
+}
+
+/* All bubbles */
+
+.bubble {
+    background-color: #f5f5f5;
+    color: #111;
+    width: 120px;
+    padding: 15px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* First bubble */
+
+.bubble-one {
+    position:fixed;
+    margin-left: 50px;
+    top: 1%;
+}
+
+/* Second bubble */
+
+.bubble-two {
+    position:sticky;
+    top: 1%;
+    left: 30%;
+    margin-top: 20%;
+}
+
+/* Third bubble */
+
+.bubble-three {
+    position: absolute;
+    left: 76%;
+    margin-top: -2%;
+    margin-left: 0;
+    bottom: 45%;
+}
+
+/* Fourth bubble */
+
+.bubble-four {
+    position: absolute;
+    right: 25%;
+    bottom: 2%;
+}
+
+/* Fifth bubble */
+
+.bubble-five {
+    position: relative;
+    margin-left: 56%;
+    margin-top: -30%;
+}
+
+.counter {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+}
