@@ -1,0 +1,206 @@
+/* Загальні стилі */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "header"
+        "nav"
+        "hero"
+        "main"
+        "footer";
+    grid-template-rows: auto auto auto 1fr auto;
+    gap: 16px;
+    background-color: #f3f6f4;
+    color: #24352f;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+/* Шапка і меню */
+header {
+    grid-area: header;
+    padding: 20px;
+    border-radius: 14px;
+    background-color: #21483d;
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+nav {
+    grid-area: nav;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 8px;
+    padding: 8px;
+    border: 1px solid #dce5df;
+    border-radius: 14px;
+    background-color: white;
+}
+
+nav a {
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: #21483d;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background-color: #e4efe8;
+}
+
+/* Вітальний блок */
+.hero {
+    grid-area: hero;
+    padding: 40px 20px;
+    border-radius: 14px;
+    background-color: #e0eee6;
+    text-align: center;
+}
+
+.hero h2 {
+    margin: 0 0 8px;
+    font-size: clamp(26px, 5vw, 40px);
+}
+
+.hero p {
+    margin: 0;
+    color: #456157;
+}
+
+/* Категорії та товари */
+main {
+    grid-area: main;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "categories"
+        "products";
+    align-content: start;
+    align-items: start;
+    gap: 20px;
+}
+
+.categories {
+    grid-area: categories;
+    padding: 18px;
+    border: 1px solid #dce5df;
+    border-radius: 14px;
+    background-color: white;
+}
+
+.categories h2,
+.products h2 {
+    margin: 0 0 14px;
+    font-size: 22px;
+}
+
+.categories ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #456157;
+}
+
+.categories li + li {
+    margin-top: 6px;
+}
+
+.products {
+    grid-area: products;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+}
+
+.product {
+    overflow: hidden;
+    border: 1px solid #dce5df;
+    border-radius: 14px;
+    background-color: white;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(33, 72, 61, 0.06);
+}
+
+.product-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 180px;
+    padding: 16px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.product h3 {
+    margin: 12px 12px 2px;
+    font-size: 18px;
+}
+
+.product p {
+    margin: 0 12px 14px;
+    color: #27604d;
+    font-weight: bold;
+}
+
+.image-1 { background-color: #e4edf5; }
+.image-2 { background-color: #e4efe6; }
+.image-3 { background-color: #f3e7ed; }
+.image-4 { background-color: #f6efdb; }
+.image-5 { background-color: #f5e7df; }
+.image-6 { background-color: #dfeeed; }
+
+/* Підвал */
+footer {
+    grid-area: footer;
+    padding: 16px;
+    border-top: 1px solid #dce5df;
+    color: #456157;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Планшет */
+@media (min-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Комп’ютер */
+@media (min-width: 1024px) {
+    main {
+        grid-template-columns: 220px minmax(0, 1fr);
+        grid-template-areas: "categories products";
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
